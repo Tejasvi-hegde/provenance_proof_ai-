@@ -1,0 +1,223 @@
+{
+ "f49d404c3cc58f966292006209093d6ed274c03c9f435c6d11776b0bee06bbd2": {
+  "manifest": {
+   "content_sha256": "01139985ea03245d2cf93374b02549662430889bfb42c3793c5e8d42d1a5bd99",
+   "phash": "e95b9648b2e74ddbb4a516a368d8f026f946ab50c90facaa948d6db035a917a5",
+   "parent": null,
+   "creator": "StableDiffusion-Service",
+   "public_key": "2b6b33efb5618ca2ac53d9433449495588bc0bdcc1370bcf4a96cae28d05a9dd",
+   "tool": "text-to-image",
+   "note": "prompt #0",
+   "timestamp": 1792127762
+  },
+  "signature": "4ac546f0408833665c109a025c1b77271d3225b857d9d10d4d27aff78d22a6ce5ce447e9bb5832a064e7cd903e71a342fbbab20feb1ba33fc8c887ecaf40520c"
+ },
+ "707a3795917350b65eaf3cb3181bc11a21b34376909e71139ed2a2c620ce478c": {
+  "manifest": {
+   "content_sha256": "27e05f680f4b100c2acd115da34e86714c70944ac4676c09c5716fe7632684db",
+   "phash": "e9d39522b6744ddb92e516296c58f02fe94f6bd0690fac2690ad69b417a99625",
+   "parent": "f49d404c3cc58f966292006209093d6ed274c03c9f435c6d11776b0bee06bbd2",
+   "creator": "Alice (artist)",
+   "public_key": "ed164ef3a01fd952bbed8d9c848429c67523ca798050b45ab3fe2a7acf271f2b",
+   "tool": "inpainting edit",
+   "note": "artist retouch",
+   "timestamp": 1792127762
+  },
+  "signature": "3f36df3826fbd666167f1d9e88aa8dc7dd7a353373bd89a3df0aa92c8372392576753de97f26064932e86fdd9b6549b2a1a7f02232dfd846a86896d8b3494c04"
+ },
+ "b8fe8331fff122fe76827f8beff88417504d227dc48a2a17dc8ecf48be2ccdd1": {
+  "manifest": {
+   "content_sha256": "fc0d565353726ef195ce62bb5496562d2b3d92545e8917e3ce3489d7bc0a07a9",
+   "phash": "ed53a660b274cd9b92e516296c58f626e946abd8498fec8690af69b297a8166c",
+   "parent": "707a3795917350b65eaf3cb3181bc11a21b34376909e71139ed2a2c620ce478c",
+   "creator": "Bob (remixer)",
+   "public_key": "33be79697ee7c410b668685e2a5c29cb355da1e59d296a4fdbad5305a6697a62",
+   "tool": "style remix",
+   "note": "remix of Alice's edit",
+   "timestamp": 1792127762
+  },
+  "signature": "9f96a1bef1fb18f10e609bcfe610e1f09ee446ff38b937e9ac3062bdfb9e00d23592f50034dfd9f3e8fb50d4681502987a2dc3c31c40ea191a0f08475c5d5e04"
+ },
+ "07e173a8be1899eb99e200423e545acc4baa5918d5d6267124d139b170337b72": {
+  "manifest": {
+   "content_sha256": "7116321e4f402fcf59eba868685177674f045357a686b34f94c2225a8d8ed8d7",
+   "phash": "ec70d3c586c3f83834a73e97e836c4e1164d39663cb3241e31e517f8d847bc89",
+   "parent": null,
+   "creator": "StableDiffusion-Service",
+   "public_key": "2b6b33efb5618ca2ac53d9433449495588bc0bdcc1370bcf4a96cae28d05a9dd",
+   "tool": "text-to-image",
+   "note": "prompt #1",
+   "timestamp": 1792127762
+  },
+  "signature": "275f53002a7d75f57488744fd0704f463a2142d3d8f3d1d6ac4080616020fe7f45aacc3e22d086b37ae4afb8cc837d448e7b2213485c8085bb3297fe37dbcf04"
+ },
+ "b9f818e2e8ba11861fefa9fd87912fc3e72fe2498604f54987eaee4fe2d1148d": {
+  "manifest": {
+   "content_sha256": "c209c5b910f26e9ccd77b83129c0484405f789c752dbd04c5b4ed60c27355dc4",
+   "phash": "ec70d3c586e5f83a34e73e97e83684c1164d39e63cb3240e35e597f0d843b889",
+   "parent": "07e173a8be1899eb99e200423e545acc4baa5918d5d6267124d139b170337b72",
+   "creator": "Alice (artist)",
+   "public_key": "ed164ef3a01fd952bbed8d9c848429c67523ca798050b45ab3fe2a7acf271f2b",
+   "tool": "inpainting edit",
+   "note": "artist retouch",
+   "timestamp": 1792127762
+  },
+  "signature": "a2f3fd60d6ee62e3b899d52a14f234de4de2c130b3311daef3dee0d1fab32372a91ce8f40ffbde8ea17289416df45e1459bb1239045742c0a7b9c0555ad5a708"
+ },
+ "5b55fc66a9156eb8cf483a4a87b6947320ed3ab1a5fc0e5d4a437cd22dde9210": {
+  "manifest": {
+   "content_sha256": "f8e9c0237de19988c734260fb9075c94cb510d500d5f6916644c27786e1381f0",
+   "phash": "ec70d3c586e5f83a34e73e97e83684c1142d39e63cb3241e31e597f0d843b8a9",
+   "parent": "b9f818e2e8ba11861fefa9fd87912fc3e72fe2498604f54987eaee4fe2d1148d",
+   "creator": "Bob (remixer)",
+   "public_key": "33be79697ee7c410b668685e2a5c29cb355da1e59d296a4fdbad5305a6697a62",
+   "tool": "style remix",
+   "note": "remix of Alice's edit",
+   "timestamp": 1792127762
+  },
+  "signature": "b18fc145689cbf833048c83d2a9ee11a2c6dea182a4e66086418e53c3d37eb6e898d5ef51c878037a94b2f2c00b1a6d170d1d57897a1388f30f1cceb8d52e60d"
+ },
+ "13a523774c2f85469b625b27a57519fdbe4dc51833f5ae7df54981c0d4e93f00": {
+  "manifest": {
+   "content_sha256": "e4fb561fcda8252e8ebbfad208d21f7101be667f1c2ccc661cdcc1d191234d37",
+   "phash": "ef6a2469472c52552a9602c8ada4b39756566dce40c67145bff73fd39c422935",
+   "parent": null,
+   "creator": "StableDiffusion-Service",
+   "public_key": "2b6b33efb5618ca2ac53d9433449495588bc0bdcc1370bcf4a96cae28d05a9dd",
+   "tool": "text-to-image",
+   "note": "prompt #2",
+   "timestamp": 1792127762
+  },
+  "signature": "c81636f0999f6972e9de27126256c0799e7799527844df3da49486ea0835ad6179566371451c89442409e440623bb9b0494c2e8adc4f77d4ca2b5945767ece0b"
+ },
+ "651f716c6e5024e19600c3761eae67719ed7abb73ba1d642fdf0bd996388b182": {
+  "manifest": {
+   "content_sha256": "bdc3530d5ba560b0a48fd89acbde6b6ebc8dbba4cf95f3792f395c6134ccf675",
+   "phash": "ee6a2469472d52752a9602c8ada4b39756566dce44c6710dbff737d31c42a915",
+   "parent": "13a523774c2f85469b625b27a57519fdbe4dc51833f5ae7df54981c0d4e93f00",
+   "creator": "Alice (artist)",
+   "public_key": "ed164ef3a01fd952bbed8d9c848429c67523ca798050b45ab3fe2a7acf271f2b",
+   "tool": "inpainting edit",
+   "note": "artist retouch",
+   "timestamp": 1792127762
+  },
+  "signature": "f05f01b4776d30c2bdf3ec4307ecf723865c7325fcbbb1868ef2fcfb061f2f78d2cddbfba8c91399d0f9a5f53c8e97122ae982224085c3456fbb80c89b3c4d0b"
+ },
+ "d5267d425d863cbbe887fcf436cba0af1626955125ff735cbdb013d6eadd0080": {
+  "manifest": {
+   "content_sha256": "13eae65c307cdf4f69f17cf6f37c858a2ebd9b7480d039e7dab011363f8ca0a3",
+   "phash": "ef6a2469472cd2752a9602c8ada4b39656566dce40c67545bff737d31c422935",
+   "parent": "651f716c6e5024e19600c3761eae67719ed7abb73ba1d642fdf0bd996388b182",
+   "creator": "Bob (remixer)",
+   "public_key": "33be79697ee7c410b668685e2a5c29cb355da1e59d296a4fdbad5305a6697a62",
+   "tool": "style remix",
+   "note": "remix of Alice's edit",
+   "timestamp": 1792127762
+  },
+  "signature": "0fb9a916947017e4ff294460bbd778c5e693e7980a2b8d7edac2cccdc5205646e3d1f3315f9b219b3fb1d647df7d88ca5603a0ca0f10df102a9d17e5d1b9bc00"
+ },
+ "b62d0061aa36fec8e86b8c9b3c9cab86c03ceca7d878762fc1a8ddd36b602d8d": {
+  "manifest": {
+   "content_sha256": "50437326d50a5c8eb19b39894d8c3d72495300a7daca19dc6119645f79dbc71f",
+   "phash": "af811a93987aa4fcf8fe786ec64983e2b0745e155303ac48a2ab386c1f9fc7e0",
+   "parent": null,
+   "creator": "StableDiffusion-Service",
+   "public_key": "2b6b33efb5618ca2ac53d9433449495588bc0bdcc1370bcf4a96cae28d05a9dd",
+   "tool": "text-to-image",
+   "note": "prompt #3",
+   "timestamp": 1792127762
+  },
+  "signature": "c77d54fd33fb65c7dee19b40b4db068f4d8fb3b5489622f1d096e856912173040a607e2f24e79207a194464aa06d29fa5f74dfeca5bfc7fdc688d991d8b62801"
+ },
+ "2daee76686d0223380418c5c1b74c5e2b16d46d39d3fb511e53f6f95a1fb1c65": {
+  "manifest": {
+   "content_sha256": "cd6d57e92e6fab87b05ddecaee9b2711f2f55b8eb7df5dd7285921247f3f41b8",
+   "phash": "af031a9392fca47c697e782e86ad83ea78725e151725ae4892da3c2c4f8fc3d0",
+   "parent": "b62d0061aa36fec8e86b8c9b3c9cab86c03ceca7d878762fc1a8ddd36b602d8d",
+   "creator": "Alice (artist)",
+   "public_key": "ed164ef3a01fd952bbed8d9c848429c67523ca798050b45ab3fe2a7acf271f2b",
+   "tool": "inpainting edit",
+   "note": "artist retouch",
+   "timestamp": 1792127762
+  },
+  "signature": "22941c9d3672a88b8b01d280c291cf85b0cee4341005495f7be924cd24f39f800d81917815d94b13f2ce201938f83320b21dcc848cd4b40e40648fd348ae770e"
+ },
+ "5c149eab0e9aca018fed3d58cf061fef65d9a0d6aaac3a8271da87da506e38bb": {
+  "manifest": {
+   "content_sha256": "4e03f50733ab06a72cae8682a04cf0bbfa090b184af8b0b3405a2f7fdac4ae07",
+   "phash": "af031ac392fce4fc697e781e86ad83ea68d29a051725ae4892da3cac0f2fc3d2",
+   "parent": "2daee76686d0223380418c5c1b74c5e2b16d46d39d3fb511e53f6f95a1fb1c65",
+   "creator": "Bob (remixer)",
+   "public_key": "33be79697ee7c410b668685e2a5c29cb355da1e59d296a4fdbad5305a6697a62",
+   "tool": "style remix",
+   "note": "remix of Alice's edit",
+   "timestamp": 1792127762
+  },
+  "signature": "8c848c6a0260ccaa71e8c637e8b678f223e5b0bf8e459c5969a892f3a39b26a0d38511a586d3de7c233bb50a4904af7d706a65c5081e0da82748cc989bfb6f0b"
+ },
+ "ed3a40b1bbe1dc3bda927326383d633e4dd2b2f5af2e14d6c7a0cf3eb5a73ef8": {
+  "manifest": {
+   "content_sha256": "8dd18c04b0f6f7362509a8b26f25ed7822cd9a18f79cfc693b9d79699ad2b520",
+   "phash": "fbdbb88c27b1d313c908233ffcc836615ec9c1f933238ce076134e3e0f9da10c",
+   "parent": null,
+   "creator": "StableDiffusion-Service",
+   "public_key": "2b6b33efb5618ca2ac53d9433449495588bc0bdcc1370bcf4a96cae28d05a9dd",
+   "tool": "text-to-image",
+   "note": "prompt #4",
+   "timestamp": 1792127762
+  },
+  "signature": "6b804b38ace20f87ee543f5c154b82f1d825b9e058f37a2b026aa8fd5561884320f24371fd63516031bac87cae8d898d4b6e8c9c9830a05d15843859dacb3b07"
+ },
+ "b726962e91bf6bffeaed4db1821131113243a737959f9a63a9eefa2ca8907458": {
+  "manifest": {
+   "content_sha256": "00758e8903bcc7d967609fa5e2c8f63dd26796708509dc2c00f8ca8ee460725e",
+   "phash": "effbb88cb6f1d253c908233becc816641ed0c1f9330b8ce97c274c362f9da01a",
+   "parent": "ed3a40b1bbe1dc3bda927326383d633e4dd2b2f5af2e14d6c7a0cf3eb5a73ef8",
+   "creator": "Alice (artist)",
+   "public_key": "ed164ef3a01fd952bbed8d9c848429c67523ca798050b45ab3fe2a7acf271f2b",
+   "tool": "inpainting edit",
+   "note": "artist retouch",
+   "timestamp": 1792127762
+  },
+  "signature": "e4d7a82aa384176060350b6e958d8a4048c55041be0a48ca4362c3407bb5160cffb7ba403d285eaffae183787a908278504ea10c463dee282f0f9bcc5a0eeb02"
+ },
+ "4296f92dfffc4b422ff9c95a206f07cbac150fdb7586722037655a84fea7a855": {
+  "manifest": {
+   "content_sha256": "a9806d0ec448f1351c09a78accd7c980b931b4ee79257543de20eb1479fa0df1",
+   "phash": "edf9b88ca7e7d343cc2a213becc897e512c03170311bccebe607cc263fb5b018",
+   "parent": "b726962e91bf6bffeaed4db1821131113243a737959f9a63a9eefa2ca8907458",
+   "creator": "Bob (remixer)",
+   "public_key": "33be79697ee7c410b668685e2a5c29cb355da1e59d296a4fdbad5305a6697a62",
+   "tool": "style remix",
+   "note": "remix of Alice's edit",
+   "timestamp": 1792127762
+  },
+  "signature": "80b13c29d775f3d5b8b05336186ba968109e24b9b08790966e1ccb1c6b4b32db7da448e3366ab5b46b15218293a6230047be06fb8ab63f4ec6c5dbd492b8270d"
+ },
+ "e8ee1090e43d12ed3138dd97c1eea13f82421a68af6a34af8e16bcb4fc5d8efb": {
+  "manifest": {
+   "content_sha256": "d82a2f1fc96d79e7c67748854b6d7346a9fc7eeec425046603fd4f437bfd426e",
+   "phash": "9a513096c124ab63565faf604d87f0951b60e5d379fca37af05b2e0567322c3e",
+   "parent": null,
+   "creator": "Charlie (demo)",
+   "public_key": "bf1427e3aecf3ef3fc6ce2a8112ac25d1c90f83a0007d876a50f434e6d62461e",
+   "tool": "img2img",
+   "note": "registered via demo UI",
+   "timestamp": 1792127794
+  },
+  "signature": "3029139fb9b430b9afcf273236d90d24ee4c7ee2b13cc96bde8dd1d211040b9156af1ba6bd3c10d5b806fb9642976c24ba2c675f6528c67549eb13c263aeb809"
+ },
+ "1a058f6595973bc8c238ffa5ada58ad4ba902ae1c8cd80407def8442d946da26": {
+  "manifest": {
+   "content_sha256": "cde48caabe4fba704db41187e76d96f67ad7a45c3e654308ec81c5f61cc334ba",
+   "phash": "9ad73096c524eb62565faf601587f01497e0e592f3fc837af05bae04c43aac2e",
+   "parent": "e8ee1090e43d12ed3138dd97c1eea13f82421a68af6a34af8e16bcb4fc5d8efb",
+   "creator": "Charlie (demo)",
+   "public_key": "bf1427e3aecf3ef3fc6ce2a8112ac25d1c90f83a0007d876a50f434e6d62461e",
+   "tool": "img2img",
+   "note": "registered via demo ",
+   "timestamp": 1792127933
+  },
+  "signature": "bccef495b81ff2bb73941338017938bf34bb422a29a72b65128b1143c030d9deaa62ae09b86142a30188f8514bb819b821a474abcc6b131cc79c07b8c89d7e04"
+ }
+}
