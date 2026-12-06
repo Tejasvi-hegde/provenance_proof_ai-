@@ -1,0 +1,11 @@
+# Everything: core + SSCD learned descriptor + TrustMark watermark + SD-Turbo data generation.
+#   pip install -r requirements-full.txt --extra-index-url https://download.pytorch.org/whl/cpu
+# On Windows, trustmark needs UTF-8 mode to install:  set PYTHONUTF8=1  (PowerShell: $env:PYTHONUTF8=1)
+-r requirements.txt
+torch==2.15.0
+torchvision==0.29.2
+trustmark==0.9.2
+diffusers==0.43.0
+transformers==5.26.0
+accelerate==1.16.0
+safetensors==0.8.0

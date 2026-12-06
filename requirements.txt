@@ -1,5 +1,15 @@
-pillow
-numpy
-cryptography
-streamlit
-matplotlib
+# Core: registry, PDQ fingerprint, keypoints, transparency log, C2PA, demo UI, API, tests.
+# Works without torch (the learned descriptor and watermark are then disabled).
+pillow==13.0.0
+numpy==2.5.5
+cryptography==51.0.1
+pdqhash==0.2.9
+opencv-python-headless==5.1.0.95
+faiss-cpu==1.16.1
+c2pa-python==0.39.1
+streamlit==1.68.0
+matplotlib==3.11.2
+fastapi==0.165.2
+uvicorn==0.55.0
+httpx==0.29.0
+pytest==9.2.0

@@ -1,0 +1,47 @@
+{
+ "certs": {
+  "2ee77eea23e6636f": {
+   "body": {
+    "type": "identity-certificate",
+    "subject": "StableDiffusion-Service",
+    "public_key": "e3a4a22f976a0ccd463f7314e9bb2dca767bfd69aa99ca8cfe962da18d1cbb8d",
+    "key_id": "2ee77eea23e6636f",
+    "role": "creator",
+    "not_before": 1796555198,
+    "issuer": "Registry Authority",
+    "issuer_key": "5476166db37dc8059b6a7005150f8359daf509ec53c59af825742108e80e961a",
+    "serial": 1
+   },
+   "signature": "eeb858e1f8339f9b67a9c3ae69a7b46134445814353464756bab5218f86370fe6ed245f1577b3b09090c1a4f7648dd0e6e3e7221e7f1030947e770f41440830c"
+  },
+  "ad14efb30950d6ad": {
+   "body": {
+    "type": "identity-certificate",
+    "subject": "Alice (artist)",
+    "public_key": "82ffdab8d500d1d4ad7ed705ad1ea456038c27991fc908395bc39e7015d0496f",
+    "key_id": "ad14efb30950d6ad",
+    "role": "creator",
+    "not_before": 1796555198,
+    "issuer": "Registry Authority",
+    "issuer_key": "5476166db37dc8059b6a7005150f8359daf509ec53c59af825742108e80e961a",
+    "serial": 2
+   },
+   "signature": "d4700c1f1c772e89550c66eb8727156f67d901b369d09ccf4bb8c4d128e7221a1658469b8a15c8757183d8faf045451e1d8a86ba52269bf782667de75b29b801"
+  },
+  "31b37a0973677882": {
+   "body": {
+    "type": "identity-certificate",
+    "subject": "Bob (remixer)",
+    "public_key": "eecb33fed9681a7cd9867949d33f01261f97a1edf6b722805286289e6edc9d89",
+    "key_id": "31b37a0973677882",
+    "role": "creator",
+    "not_before": 1796555198,
+    "issuer": "Registry Authority",
+    "issuer_key": "5476166db37dc8059b6a7005150f8359daf509ec53c59af825742108e80e961a",
+    "serial": 3
+   },
+   "signature": "df7d7d2a7bf97bed4e1f07d5368157201118f660392432a64b191c23a477ab536e9f9505dfcacc3279d9597f33a0e55b4147c2659ae1cf722225c8db47bb8904"
+  }
+ },
+ "revocations": {}
+}

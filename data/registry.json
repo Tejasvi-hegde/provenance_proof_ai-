@@ -1,223 +1,589 @@
 {
- "f49d404c3cc58f966292006209093d6ed274c03c9f435c6d11776b0bee06bbd2": {
-  "manifest": {
-   "content_sha256": "01139985ea03245d2cf93374b02549662430889bfb42c3793c5e8d42d1a5bd99",
-   "phash": "e95b9648b2e74ddbb4a516a368d8f026f946ab50c90facaa948d6db035a917a5",
-   "parent": null,
-   "creator": "StableDiffusion-Service",
-   "public_key": "2b6b33efb5618ca2ac53d9433449495588bc0bdcc1370bcf4a96cae28d05a9dd",
-   "tool": "text-to-image",
-   "note": "prompt #0",
-   "timestamp": 1792127762
+ "schema": "provenance-proof/1",
+ "nodes": {
+  "85c6587554ac44d9612000dc0c845d64632b64db8edf1ecfb698d2a58b8bbff3": {
+   "manifest": {
+    "schema": "provenance-proof/1",
+    "content_sha256": "b3866c88b0aa8630d566d453930f5739846b96d0d988257f9e9aa6d5f140b7f4",
+    "soft_bindings": [
+     {
+      "alg": "org.provenance-proof.pdq.1",
+      "value": "1b63ff662466e22ea6762e3650c69a94e9366c3f8cb8e19d63591989ddd7a080",
+      "quality": 100
+     },
+     {
+      "alg": "com.adobe.trustmark.Q",
+      "value": "1078411962496"
+     }
+    ],
+    "parents": [],
+    "creator": "StableDiffusion-Service",
+    "public_key": "e3a4a22f976a0ccd463f7314e9bb2dca767bfd69aa99ca8cfe962da18d1cbb8d",
+    "actions": [
+     {
+      "action": "c2pa.created",
+      "softwareAgent": "text-to-image",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "parameters": {
+       "model": "stable-diffusion-v1",
+       "prompt": "first blood, john rambo, art by boris vallejo "
+      }
+     }
+    ],
+    "note": "prompt #0",
+    "claimed_time": 1796555203
+   },
+   "signature": "d3ef3200c560e20bce35dbc554da9befb011fd5979c55751ddc678e72210c4c519eb9fb6cd2d6168182af893fbdc3ff26b04b4d2b45e69fe79eba0ca1137120a"
   },
-  "signature": "4ac546f0408833665c109a025c1b77271d3225b857d9d10d4d27aff78d22a6ce5ce447e9bb5832a064e7cd903e71a342fbbab20feb1ba33fc8c887ecaf40520c"
- },
- "707a3795917350b65eaf3cb3181bc11a21b34376909e71139ed2a2c620ce478c": {
-  "manifest": {
-   "content_sha256": "27e05f680f4b100c2acd115da34e86714c70944ac4676c09c5716fe7632684db",
-   "phash": "e9d39522b6744ddb92e516296c58f02fe94f6bd0690fac2690ad69b417a99625",
-   "parent": "f49d404c3cc58f966292006209093d6ed274c03c9f435c6d11776b0bee06bbd2",
-   "creator": "Alice (artist)",
-   "public_key": "ed164ef3a01fd952bbed8d9c848429c67523ca798050b45ab3fe2a7acf271f2b",
-   "tool": "inpainting edit",
-   "note": "artist retouch",
-   "timestamp": 1792127762
+  "28b3014ab0bb6a8ac73a4e3e234288ed0e44263565444080c9d39f54e45ebd06": {
+   "manifest": {
+    "schema": "provenance-proof/1",
+    "content_sha256": "9412cf70318c43b75af6d9045fa377dd8c9c81f828dbc5670b1970a65d9518c6",
+    "soft_bindings": [
+     {
+      "alg": "org.provenance-proof.pdq.1",
+      "value": "2d621a642526532fef5acef6dc621294e654e43f9ec0e99f61780d89bcd7a0b0",
+      "quality": 100
+     },
+     {
+      "alg": "com.adobe.trustmark.Q",
+      "value": "302956068895"
+     }
+    ],
+    "parents": [
+     "85c6587554ac44d9612000dc0c845d64632b64db8edf1ecfb698d2a58b8bbff3"
+    ],
+    "creator": "Alice (artist)",
+    "public_key": "82ffdab8d500d1d4ad7ed705ad1ea456038c27991fc908395bc39e7015d0496f",
+    "actions": [
+     {
+      "action": "c2pa.edited",
+      "softwareAgent": "img2img edit",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "parameters": {
+       "model": "stabilityai/sd-turbo",
+       "prompt": "golden hour sunset lighting",
+       "seed": 1673046167,
+       "strength": 0.54
+      }
+     }
+    ],
+    "note": "artist retouch",
+    "claimed_time": 1796555204
+   },
+   "signature": "d3a05f9f385836318bcb0684d11d52d28c109acfe825f0704be0f5ac64d43a2aec9c796175b006c830a947da1a79314d2e0aa14d44741caf19a34a4e56bc4005"
   },
-  "signature": "3f36df3826fbd666167f1d9e88aa8dc7dd7a353373bd89a3df0aa92c8372392576753de97f26064932e86fdd9b6549b2a1a7f02232dfd846a86896d8b3494c04"
- },
- "b8fe8331fff122fe76827f8beff88417504d227dc48a2a17dc8ecf48be2ccdd1": {
-  "manifest": {
-   "content_sha256": "fc0d565353726ef195ce62bb5496562d2b3d92545e8917e3ce3489d7bc0a07a9",
-   "phash": "ed53a660b274cd9b92e516296c58f626e946abd8498fec8690af69b297a8166c",
-   "parent": "707a3795917350b65eaf3cb3181bc11a21b34376909e71139ed2a2c620ce478c",
-   "creator": "Bob (remixer)",
-   "public_key": "33be79697ee7c410b668685e2a5c29cb355da1e59d296a4fdbad5305a6697a62",
-   "tool": "style remix",
-   "note": "remix of Alice's edit",
-   "timestamp": 1792127762
+  "5d010e7ce7c1d6e0985b1b383593cdf99dc855c011d06a30ba5ea6df37aed2f9": {
+   "manifest": {
+    "schema": "provenance-proof/1",
+    "content_sha256": "692faf3aa3766926428387f479f4c1fe3a960b521ad0ead75dc7e7adfe905391",
+    "soft_bindings": [
+     {
+      "alg": "org.provenance-proof.pdq.1",
+      "value": "2f425b642727c3af6b5accfed8621297e254642f9ec4e99d61782d81bcd780b0",
+      "quality": 100
+     },
+     {
+      "alg": "com.adobe.trustmark.Q",
+      "value": "466551427544"
+     }
+    ],
+    "parents": [
+     "28b3014ab0bb6a8ac73a4e3e234288ed0e44263565444080c9d39f54e45ebd06"
+    ],
+    "creator": "Bob (remixer)",
+    "public_key": "eecb33fed9681a7cd9867949d33f01261f97a1edf6b722805286289e6edc9d89",
+    "actions": [
+     {
+      "action": "c2pa.edited",
+      "softwareAgent": "style remix",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "parameters": {
+       "model": "stabilityai/sd-turbo",
+       "prompt": "autumn, orange leaves",
+       "seed": 842649675,
+       "strength": 0.37
+      }
+     }
+    ],
+    "note": "remix of Alice's edit",
+    "claimed_time": 1796555204
+   },
+   "signature": "640959848313c113c21b4d690616d4a04115e121c38624b9bc3ea5b9b31e3ef67f23a1b3ac4c9bd402b3c12b7f67bb440aa599ee3bc709cac9c7494390245e0b"
   },
-  "signature": "9f96a1bef1fb18f10e609bcfe610e1f09ee446ff38b937e9ac3062bdfb9e00d23592f50034dfd9f3e8fb50d4681502987a2dc3c31c40ea191a0f08475c5d5e04"
- },
- "07e173a8be1899eb99e200423e545acc4baa5918d5d6267124d139b170337b72": {
-  "manifest": {
-   "content_sha256": "7116321e4f402fcf59eba868685177674f045357a686b34f94c2225a8d8ed8d7",
-   "phash": "ec70d3c586c3f83834a73e97e836c4e1164d39663cb3241e31e517f8d847bc89",
-   "parent": null,
-   "creator": "StableDiffusion-Service",
-   "public_key": "2b6b33efb5618ca2ac53d9433449495588bc0bdcc1370bcf4a96cae28d05a9dd",
-   "tool": "text-to-image",
-   "note": "prompt #1",
-   "timestamp": 1792127762
+  "17d203ec48ed4f16c4b1e06b318f082f7399898f703ab70b50ed0582b89a0dd2": {
+   "manifest": {
+    "schema": "provenance-proof/1",
+    "content_sha256": "ff176888ca0448d0d20ea1d92a195934c075f7fc1952060b5fa439637a1cee61",
+    "soft_bindings": [
+     {
+      "alg": "org.provenance-proof.pdq.1",
+      "value": "6d52a71866193a27d4b3d8b7f03971b999d82758add087d027f399336622958e",
+      "quality": 100
+     },
+     {
+      "alg": "com.adobe.trustmark.Q",
+      "value": "165857397041"
+     }
+    ],
+    "parents": [],
+    "creator": "StableDiffusion-Service",
+    "public_key": "e3a4a22f976a0ccd463f7314e9bb2dca767bfd69aa99ca8cfe962da18d1cbb8d",
+    "actions": [
+     {
+      "action": "c2pa.created",
+      "softwareAgent": "text-to-image",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "parameters": {
+       "model": "stable-diffusion-v1",
+       "prompt": "kodak portra 4 0 0, wetplate, photo, surreal, weird fashion, in the nature, highly detailed face, very beautiful model, portrait, ultra - realistic and lifelike eyes, close up, extravagant dress, carn"
+      }
+     }
+    ],
+    "note": "prompt #1",
+    "claimed_time": 1796555204
+   },
+   "signature": "4e6df62ddf1b1135b83b35376ddd18f2d42c8f1dc83b1586383e56b8fe8799e1661fb8644fa582c1d77ad62b99fdba2774f38f2a0910abea0b6316284eaa2c05"
   },
-  "signature": "275f53002a7d75f57488744fd0704f463a2142d3d8f3d1d6ac4080616020fe7f45aacc3e22d086b37ae4afb8cc837d448e7b2213485c8085bb3297fe37dbcf04"
- },
- "b9f818e2e8ba11861fefa9fd87912fc3e72fe2498604f54987eaee4fe2d1148d": {
-  "manifest": {
-   "content_sha256": "c209c5b910f26e9ccd77b83129c0484405f789c752dbd04c5b4ed60c27355dc4",
-   "phash": "ec70d3c586e5f83a34e73e97e83684c1164d39e63cb3240e35e597f0d843b889",
-   "parent": "07e173a8be1899eb99e200423e545acc4baa5918d5d6267124d139b170337b72",
-   "creator": "Alice (artist)",
-   "public_key": "ed164ef3a01fd952bbed8d9c848429c67523ca798050b45ab3fe2a7acf271f2b",
-   "tool": "inpainting edit",
-   "note": "artist retouch",
-   "timestamp": 1792127762
+  "c6df0320bed9b0b62d71459aab3dec7686e364361ee30fb9eb0a0a9bcbad92d2": {
+   "manifest": {
+    "schema": "provenance-proof/1",
+    "content_sha256": "2d319f9bd652b3184bf7d7daf6356481c79f9b66ab6d3376bcffdb7466e9e2f2",
+    "soft_bindings": [
+     {
+      "alg": "org.provenance-proof.pdq.1",
+      "value": "6d70a7d876197223d0b3d8b7f03970b999d9e75889d297d0679299336622918e",
+      "quality": 100
+     },
+     {
+      "alg": "com.adobe.trustmark.Q",
+      "value": "911464870173"
+     }
+    ],
+    "parents": [
+     "17d203ec48ed4f16c4b1e06b318f082f7399898f703ab70b50ed0582b89a0dd2"
+    ],
+    "creator": "Alice (artist)",
+    "public_key": "82ffdab8d500d1d4ad7ed705ad1ea456038c27991fc908395bc39e7015d0496f",
+    "actions": [
+     {
+      "action": "c2pa.edited",
+      "softwareAgent": "img2img edit",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "parameters": {
+       "model": "stabilityai/sd-turbo",
+       "prompt": "golden hour sunset lighting",
+       "seed": 363599299,
+       "strength": 0.31
+      }
+     }
+    ],
+    "note": "artist retouch",
+    "claimed_time": 1796555205
+   },
+   "signature": "b0da10a962781d0ea1160e76bd9757fbf27a38774e4ca262d10229d05703429c59982bfb7fd79fb931f044e15863fa0cde4f4746407a2fc4d9d991720b71690a"
   },
-  "signature": "a2f3fd60d6ee62e3b899d52a14f234de4de2c130b3311daef3dee0d1fab32372a91ce8f40ffbde8ea17289416df45e1459bb1239045742c0a7b9c0555ad5a708"
- },
- "5b55fc66a9156eb8cf483a4a87b6947320ed3ab1a5fc0e5d4a437cd22dde9210": {
-  "manifest": {
-   "content_sha256": "f8e9c0237de19988c734260fb9075c94cb510d500d5f6916644c27786e1381f0",
-   "phash": "ec70d3c586e5f83a34e73e97e83684c1142d39e63cb3241e31e597f0d843b8a9",
-   "parent": "b9f818e2e8ba11861fefa9fd87912fc3e72fe2498604f54987eaee4fe2d1148d",
-   "creator": "Bob (remixer)",
-   "public_key": "33be79697ee7c410b668685e2a5c29cb355da1e59d296a4fdbad5305a6697a62",
-   "tool": "style remix",
-   "note": "remix of Alice's edit",
-   "timestamp": 1792127762
+  "964f956300feca6c22c7345b48a163588094b6a76c05aaff98bd4d389459ac16": {
+   "manifest": {
+    "schema": "provenance-proof/1",
+    "content_sha256": "0dc5ef4bd43caae4e017c65cae09ed0a00ea162c2f397c9058b656aab3356627",
+    "soft_bindings": [
+     {
+      "alg": "org.provenance-proof.pdq.1",
+      "value": "4970cdd876197a27d4b7dc27b239709998d8e75889f297d065929d236723918e",
+      "quality": 100
+     },
+     {
+      "alg": "com.adobe.trustmark.Q",
+      "value": "49161296153"
+     }
+    ],
+    "parents": [
+     "c6df0320bed9b0b62d71459aab3dec7686e364361ee30fb9eb0a0a9bcbad92d2"
+    ],
+    "creator": "Bob (remixer)",
+    "public_key": "eecb33fed9681a7cd9867949d33f01261f97a1edf6b722805286289e6edc9d89",
+    "actions": [
+     {
+      "action": "c2pa.edited",
+      "softwareAgent": "style remix",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "parameters": {
+       "model": "stabilityai/sd-turbo",
+       "prompt": "stained glass style",
+       "seed": 244772251,
+       "strength": 0.36
+      }
+     }
+    ],
+    "note": "remix of Alice's edit",
+    "claimed_time": 1796555205
+   },
+   "signature": "5a25d1804e0b5b7b4750d3ad231dbeab107db47dd04bd8176e91db8a70d605995a2a21be65eb1dd0e9a82549a50e8e33c403d3f15e8bbf417812f7cd49931a0b"
   },
-  "signature": "b18fc145689cbf833048c83d2a9ee11a2c6dea182a4e66086418e53c3d37eb6e898d5ef51c878037a94b2f2c00b1a6d170d1d57897a1388f30f1cceb8d52e60d"
- },
- "13a523774c2f85469b625b27a57519fdbe4dc51833f5ae7df54981c0d4e93f00": {
-  "manifest": {
-   "content_sha256": "e4fb561fcda8252e8ebbfad208d21f7101be667f1c2ccc661cdcc1d191234d37",
-   "phash": "ef6a2469472c52552a9602c8ada4b39756566dce40c67145bff73fd39c422935",
-   "parent": null,
-   "creator": "StableDiffusion-Service",
-   "public_key": "2b6b33efb5618ca2ac53d9433449495588bc0bdcc1370bcf4a96cae28d05a9dd",
-   "tool": "text-to-image",
-   "note": "prompt #2",
-   "timestamp": 1792127762
+  "38bcaad4d681fba93872c31017f8f8a5365ba70af7464b508642c895f1cd767c": {
+   "manifest": {
+    "schema": "provenance-proof/1",
+    "content_sha256": "b315e75335b73b157010cc616924a18b603dd3ecdb9bd233c9c91b5e41d9e89b",
+    "soft_bindings": [
+     {
+      "alg": "org.provenance-proof.pdq.1",
+      "value": "db284de8b08d2be58d85171b5b69843f15509dc82e7c5d93d772acc8ab945723",
+      "quality": 100
+     },
+     {
+      "alg": "com.adobe.trustmark.Q",
+      "value": "930140123806"
+     }
+    ],
+    "parents": [],
+    "creator": "StableDiffusion-Service",
+    "public_key": "e3a4a22f976a0ccd463f7314e9bb2dca767bfd69aa99ca8cfe962da18d1cbb8d",
+    "actions": [
+     {
+      "action": "c2pa.created",
+      "softwareAgent": "text-to-image",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "parameters": {
+       "model": "stable-diffusion-v1",
+       "prompt": "by maxfield parrish, greg manchess, mucha "
+      }
+     }
+    ],
+    "note": "prompt #2",
+    "claimed_time": 1796555206
+   },
+   "signature": "c5015143437aa8ce1394c09d4f82d6ed6a4d8207915a76e6eab090d695ff3d6a900b2988e80364d3279bca5134bf1f3bd6589a417e2894e37c744f89f1b6810e"
   },
-  "signature": "c81636f0999f6972e9de27126256c0799e7799527844df3da49486ea0835ad6179566371451c89442409e440623bb9b0494c2e8adc4f77d4ca2b5945767ece0b"
- },
- "651f716c6e5024e19600c3761eae67719ed7abb73ba1d642fdf0bd996388b182": {
-  "manifest": {
-   "content_sha256": "bdc3530d5ba560b0a48fd89acbde6b6ebc8dbba4cf95f3792f395c6134ccf675",
-   "phash": "ee6a2469472d52752a9602c8ada4b39756566dce44c6710dbff737d31c42a915",
-   "parent": "13a523774c2f85469b625b27a57519fdbe4dc51833f5ae7df54981c0d4e93f00",
-   "creator": "Alice (artist)",
-   "public_key": "ed164ef3a01fd952bbed8d9c848429c67523ca798050b45ab3fe2a7acf271f2b",
-   "tool": "inpainting edit",
-   "note": "artist retouch",
-   "timestamp": 1792127762
+  "3b660eba24c5e8d042d29e941e729a10b7fc72f21f28e7d81e7c20cbca4d3fcb": {
+   "manifest": {
+    "schema": "provenance-proof/1",
+    "content_sha256": "6171faa9956e4f7b4281d78d208be2f0986ba325580668c2fb1d86125094bcac",
+    "soft_bindings": [
+     {
+      "alg": "org.provenance-proof.pdq.1",
+      "value": "ab887ce0b08d2be5ed85871b3b2ba43f15d00dcc2e7c5993d572acc8ab945363",
+      "quality": 100
+     },
+     {
+      "alg": "com.adobe.trustmark.Q",
+      "value": "832544418505"
+     }
+    ],
+    "parents": [
+     "38bcaad4d681fba93872c31017f8f8a5365ba70af7464b508642c895f1cd767c"
+    ],
+    "creator": "Alice (artist)",
+    "public_key": "82ffdab8d500d1d4ad7ed705ad1ea456038c27991fc908395bc39e7015d0496f",
+    "actions": [
+     {
+      "action": "c2pa.edited",
+      "softwareAgent": "img2img edit",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "parameters": {
+       "model": "stabilityai/sd-turbo",
+       "prompt": "covered in snow, winter",
+       "seed": 372071538,
+       "strength": 0.48
+      }
+     }
+    ],
+    "note": "artist retouch",
+    "claimed_time": 1796555206
+   },
+   "signature": "a7858603aa110547b52af3e0cb35a74828e598a80780e4a4ab7352cf495ef11502879e66cd95e1b04ce1d3e323182e05c53dd016c39ffd4c4f6333da4074a80a"
   },
-  "signature": "f05f01b4776d30c2bdf3ec4307ecf723865c7325fcbbb1868ef2fcfb061f2f78d2cddbfba8c91399d0f9a5f53c8e97122ae982224085c3456fbb80c89b3c4d0b"
- },
- "d5267d425d863cbbe887fcf436cba0af1626955125ff735cbdb013d6eadd0080": {
-  "manifest": {
-   "content_sha256": "13eae65c307cdf4f69f17cf6f37c858a2ebd9b7480d039e7dab011363f8ca0a3",
-   "phash": "ef6a2469472cd2752a9602c8ada4b39656566dce40c67545bff737d31c422935",
-   "parent": "651f716c6e5024e19600c3761eae67719ed7abb73ba1d642fdf0bd996388b182",
-   "creator": "Bob (remixer)",
-   "public_key": "33be79697ee7c410b668685e2a5c29cb355da1e59d296a4fdbad5305a6697a62",
-   "tool": "style remix",
-   "note": "remix of Alice's edit",
-   "timestamp": 1792127762
+  "a6c2347de2a3adb02e5f480b0a592c5b115398f9061ef93542d24cfff910328a": {
+   "manifest": {
+    "schema": "provenance-proof/1",
+    "content_sha256": "be0bea9fb41fecdd5048340431b757769eea256d595bb94a06e65dbaeaf3cdaf",
+    "soft_bindings": [
+     {
+      "alg": "org.provenance-proof.pdq.1",
+      "value": "cb907c4284492ae9cd04d71bbd6be43f1cd8fd88266c89934772ee8caf94d323",
+      "quality": 100
+     },
+     {
+      "alg": "com.adobe.trustmark.Q",
+      "value": "646360203043"
+     }
+    ],
+    "parents": [
+     "3b660eba24c5e8d042d29e941e729a10b7fc72f21f28e7d81e7c20cbca4d3fcb"
+    ],
+    "creator": "Bob (remixer)",
+    "public_key": "eecb33fed9681a7cd9867949d33f01261f97a1edf6b722805286289e6edc9d89",
+    "actions": [
+     {
+      "action": "c2pa.edited",
+      "softwareAgent": "style remix",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "parameters": {
+       "model": "stabilityai/sd-turbo",
+       "prompt": "autumn, orange leaves",
+       "seed": 1221591742,
+       "strength": 0.56
+      }
+     }
+    ],
+    "note": "remix of Alice's edit",
+    "claimed_time": 1796555206
+   },
+   "signature": "25b0b88f9defbe3b3f30ad07993f7a6b910e462e11519c5530c583b77af1811aa1b695de8798c7ae9b6e2404cd832c417bc58a38df1aef95585fe18e38137f04"
   },
-  "signature": "0fb9a916947017e4ff294460bbd778c5e693e7980a2b8d7edac2cccdc5205646e3d1f3315f9b219b3fb1d647df7d88ca5603a0ca0f10df102a9d17e5d1b9bc00"
- },
- "b62d0061aa36fec8e86b8c9b3c9cab86c03ceca7d878762fc1a8ddd36b602d8d": {
-  "manifest": {
-   "content_sha256": "50437326d50a5c8eb19b39894d8c3d72495300a7daca19dc6119645f79dbc71f",
-   "phash": "af811a93987aa4fcf8fe786ec64983e2b0745e155303ac48a2ab386c1f9fc7e0",
-   "parent": null,
-   "creator": "StableDiffusion-Service",
-   "public_key": "2b6b33efb5618ca2ac53d9433449495588bc0bdcc1370bcf4a96cae28d05a9dd",
-   "tool": "text-to-image",
-   "note": "prompt #3",
-   "timestamp": 1792127762
+  "5682b8aa1d65ab69d2864939e7c04b99bcead8eed47d8fbf9d54a81d46d75ea3": {
+   "manifest": {
+    "schema": "provenance-proof/1",
+    "content_sha256": "2ac6395b8d5a67356cc43c1c6045bbddd35247155cc06100ed71156f07e4ab94",
+    "soft_bindings": [
+     {
+      "alg": "org.provenance-proof.pdq.1",
+      "value": "d3d16d81a49e4ab159f1c791fee1418b6f85a41c0ec97c4ff0fcf247032dc134",
+      "quality": 100
+     },
+     {
+      "alg": "com.adobe.trustmark.Q",
+      "value": "274558856970"
+     }
+    ],
+    "parents": [],
+    "creator": "StableDiffusion-Service",
+    "public_key": "e3a4a22f976a0ccd463f7314e9bb2dca767bfd69aa99ca8cfe962da18d1cbb8d",
+    "actions": [
+     {
+      "action": "c2pa.created",
+      "softwareAgent": "text-to-image",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "parameters": {
+       "model": "stable-diffusion-v1",
+       "prompt": "harrison ford by kehinde wiley and rembrandt : 5. photorealistic facial features, portrait, detailed face, ultra high details, large, close - up : 1 0. "
+      }
+     }
+    ],
+    "note": "prompt #3",
+    "claimed_time": 1796555207
+   },
+   "signature": "e0638913877c9f3976df8580aeceec70f0b82311e3946a6a34d7e40bc4789909e64a2bbb10874cda69d2a0d9f67e28a0db1aca85c3b33ad7cac5068bc9596b0a"
   },
-  "signature": "c77d54fd33fb65c7dee19b40b4db068f4d8fb3b5489622f1d096e856912173040a607e2f24e79207a194464aa06d29fa5f74dfeca5bfc7fdc688d991d8b62801"
- },
- "2daee76686d0223380418c5c1b74c5e2b16d46d39d3fb511e53f6f95a1fb1c65": {
-  "manifest": {
-   "content_sha256": "cd6d57e92e6fab87b05ddecaee9b2711f2f55b8eb7df5dd7285921247f3f41b8",
-   "phash": "af031a9392fca47c697e782e86ad83ea78725e151725ae4892da3c2c4f8fc3d0",
-   "parent": "b62d0061aa36fec8e86b8c9b3c9cab86c03ceca7d878762fc1a8ddd36b602d8d",
-   "creator": "Alice (artist)",
-   "public_key": "ed164ef3a01fd952bbed8d9c848429c67523ca798050b45ab3fe2a7acf271f2b",
-   "tool": "inpainting edit",
-   "note": "artist retouch",
-   "timestamp": 1792127762
+  "41bfa1f8002ae644e0fd03619e602695c6a74e06dc24c798b2b8b4974ef6757d": {
+   "manifest": {
+    "schema": "provenance-proof/1",
+    "content_sha256": "1eac47ecb1de285b1c044d807e3e71a0833b3443668c856e933d489773008b0b",
+    "soft_bindings": [
+     {
+      "alg": "org.provenance-proof.pdq.1",
+      "value": "c1f1ac91f59c0af159f1c791e8c158a94f8525187ed97c5c70fcba4783ad4934",
+      "quality": 100
+     },
+     {
+      "alg": "com.adobe.trustmark.Q",
+      "value": "302980846173"
+     }
+    ],
+    "parents": [
+     "5682b8aa1d65ab69d2864939e7c04b99bcead8eed47d8fbf9d54a81d46d75ea3"
+    ],
+    "creator": "Alice (artist)",
+    "public_key": "82ffdab8d500d1d4ad7ed705ad1ea456038c27991fc908395bc39e7015d0496f",
+    "actions": [
+     {
+      "action": "c2pa.edited",
+      "softwareAgent": "img2img edit",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "parameters": {
+       "model": "stabilityai/sd-turbo",
+       "prompt": "golden hour sunset lighting",
+       "seed": 1849432265,
+       "strength": 0.44
+      }
+     }
+    ],
+    "note": "artist retouch",
+    "claimed_time": 1796555207
+   },
+   "signature": "6f253fd4459621b8250801f5e5ccfed282553d7bdf91418ee812affa4ab266e6a7da379abb1a4024d564fa267bfb5ecd50c975895bcba238704af3080c8d960d"
   },
-  "signature": "22941c9d3672a88b8b01d280c291cf85b0cee4341005495f7be924cd24f39f800d81917815d94b13f2ce201938f83320b21dcc848cd4b40e40648fd348ae770e"
- },
- "5c149eab0e9aca018fed3d58cf061fef65d9a0d6aaac3a8271da87da506e38bb": {
-  "manifest": {
-   "content_sha256": "4e03f50733ab06a72cae8682a04cf0bbfa090b184af8b0b3405a2f7fdac4ae07",
-   "phash": "af031ac392fce4fc697e781e86ad83ea68d29a051725ae4892da3cac0f2fc3d2",
-   "parent": "2daee76686d0223380418c5c1b74c5e2b16d46d39d3fb511e53f6f95a1fb1c65",
-   "creator": "Bob (remixer)",
-   "public_key": "33be79697ee7c410b668685e2a5c29cb355da1e59d296a4fdbad5305a6697a62",
-   "tool": "style remix",
-   "note": "remix of Alice's edit",
-   "timestamp": 1792127762
+  "9d7a738dfed3b8a08486ee195b82e1791817121b0a9a080f7f4f65d96b4b02e5": {
+   "manifest": {
+    "schema": "provenance-proof/1",
+    "content_sha256": "51c4af3bf8d49f39ec468978413167048defa58a0dd609480a1853ed1f7b41ae",
+    "soft_bindings": [
+     {
+      "alg": "org.provenance-proof.pdq.1",
+      "value": "f1f1ec83df9d02f909f14791ecc158850f85a51c46c97c4cf07cf24783ed4974",
+      "quality": 100
+     },
+     {
+      "alg": "com.adobe.trustmark.Q",
+      "value": "192322730146"
+     }
+    ],
+    "parents": [
+     "41bfa1f8002ae644e0fd03619e602695c6a74e06dc24c798b2b8b4974ef6757d"
+    ],
+    "creator": "Bob (remixer)",
+    "public_key": "eecb33fed9681a7cd9867949d33f01261f97a1edf6b722805286289e6edc9d89",
+    "actions": [
+     {
+      "action": "c2pa.edited",
+      "softwareAgent": "style remix",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "parameters": {
+       "model": "stabilityai/sd-turbo",
+       "prompt": "pop art, bold colors",
+       "seed": 1094152418,
+       "strength": 0.44
+      }
+     }
+    ],
+    "note": "remix of Alice's edit",
+    "claimed_time": 1796555207
+   },
+   "signature": "1e50ff36036328de34c98623778d2f11b07a1529074432cb08ca76682fc606a694a037506893341947ae8d406daca9e2cb30e0ee7f4a42ea61a66c9a8437ae0f"
   },
-  "signature": "8c848c6a0260ccaa71e8c637e8b678f223e5b0bf8e459c5969a892f3a39b26a0d38511a586d3de7c233bb50a4904af7d706a65c5081e0da82748cc989bfb6f0b"
- },
- "ed3a40b1bbe1dc3bda927326383d633e4dd2b2f5af2e14d6c7a0cf3eb5a73ef8": {
-  "manifest": {
-   "content_sha256": "8dd18c04b0f6f7362509a8b26f25ed7822cd9a18f79cfc693b9d79699ad2b520",
-   "phash": "fbdbb88c27b1d313c908233ffcc836615ec9c1f933238ce076134e3e0f9da10c",
-   "parent": null,
-   "creator": "StableDiffusion-Service",
-   "public_key": "2b6b33efb5618ca2ac53d9433449495588bc0bdcc1370bcf4a96cae28d05a9dd",
-   "tool": "text-to-image",
-   "note": "prompt #4",
-   "timestamp": 1792127762
+  "eefbcbff3feb13238f3084668a6a668b295f3b8bde19ac7e8407ebc2314a66bd": {
+   "manifest": {
+    "schema": "provenance-proof/1",
+    "content_sha256": "54c696bd6664b9fb7abd3233380cd3000617e29af47cc9d54016016e471cbbd2",
+    "soft_bindings": [
+     {
+      "alg": "org.provenance-proof.pdq.1",
+      "value": "19b649ad7b5b1cfd04937ac43f633424e5a40b768e4bfc5b08d25a96e7182539",
+      "quality": 100
+     },
+     {
+      "alg": "com.adobe.trustmark.Q",
+      "value": "940221180942"
+     }
+    ],
+    "parents": [],
+    "creator": "StableDiffusion-Service",
+    "public_key": "e3a4a22f976a0ccd463f7314e9bb2dca767bfd69aa99ca8cfe962da18d1cbb8d",
+    "actions": [
+     {
+      "action": "c2pa.created",
+      "softwareAgent": "text-to-image",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "parameters": {
+       "model": "stable-diffusion-v1",
+       "prompt": "stargate made of stone that form a circle, cinematic view, epic sky, detailed, concept art, low angle, high detail, warm lighting, volumetric, godrays, vivid, beautiful, trending on artstation, by jor"
+      }
+     }
+    ],
+    "note": "prompt #4",
+    "claimed_time": 1796555208
+   },
+   "signature": "f270f8bff4333351a543df0dbc76219b31c47de7b71606cdcad8d61c9dd3c7cdff71dc36fc66844a0c51efebe77d8abb8ffd6a9f53c1b80d3c1781c051aef50d"
   },
-  "signature": "6b804b38ace20f87ee543f5c154b82f1d825b9e058f37a2b026aa8fd5561884320f24371fd63516031bac87cae8d898d4b6e8c9c9830a05d15843859dacb3b07"
- },
- "b726962e91bf6bffeaed4db1821131113243a737959f9a63a9eefa2ca8907458": {
-  "manifest": {
-   "content_sha256": "00758e8903bcc7d967609fa5e2c8f63dd26796708509dc2c00f8ca8ee460725e",
-   "phash": "effbb88cb6f1d253c908233becc816641ed0c1f9330b8ce97c274c362f9da01a",
-   "parent": "ed3a40b1bbe1dc3bda927326383d633e4dd2b2f5af2e14d6c7a0cf3eb5a73ef8",
-   "creator": "Alice (artist)",
-   "public_key": "ed164ef3a01fd952bbed8d9c848429c67523ca798050b45ab3fe2a7acf271f2b",
-   "tool": "inpainting edit",
-   "note": "artist retouch",
-   "timestamp": 1792127762
+  "494aa08140a4c7ed407dca1485ff574414725f4ecf5823d3bb2e33d851d23a22": {
+   "manifest": {
+    "schema": "provenance-proof/1",
+    "content_sha256": "67c4b0eeb39fca3f3ba1aa7a6455fcc1a1ab1ea576208ea695d355e1984beae0",
+    "soft_bindings": [
+     {
+      "alg": "org.provenance-proof.pdq.1",
+      "value": "59b649ac6b4b1cdd14b37ac43f63352ce5260b748e4bdcdb08d25a96e7182539",
+      "quality": 100
+     },
+     {
+      "alg": "com.adobe.trustmark.Q",
+      "value": "318137619419"
+     }
+    ],
+    "parents": [
+     "eefbcbff3feb13238f3084668a6a668b295f3b8bde19ac7e8407ebc2314a66bd"
+    ],
+    "creator": "Alice (artist)",
+    "public_key": "82ffdab8d500d1d4ad7ed705ad1ea456038c27991fc908395bc39e7015d0496f",
+    "actions": [
+     {
+      "action": "c2pa.edited",
+      "softwareAgent": "img2img edit",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "parameters": {
+       "model": "stabilityai/sd-turbo",
+       "prompt": "cyberpunk neon colors",
+       "seed": 225714774,
+       "strength": 0.31
+      }
+     }
+    ],
+    "note": "artist retouch",
+    "claimed_time": 1796555208
+   },
+   "signature": "7b90e11d2ef527fa7ba4252762958bb0af4f2f11a19d84261bbd2738cff735d759f166bffd7d0dc777761b1d4a0baef63f917ab6315078ea110c1f3c8daa0e00"
   },
-  "signature": "e4d7a82aa384176060350b6e958d8a4048c55041be0a48ca4362c3407bb5160cffb7ba403d285eaffae183787a908278504ea10c463dee282f0f9bcc5a0eeb02"
- },
- "4296f92dfffc4b422ff9c95a206f07cbac150fdb7586722037655a84fea7a855": {
-  "manifest": {
-   "content_sha256": "a9806d0ec448f1351c09a78accd7c980b931b4ee79257543de20eb1479fa0df1",
-   "phash": "edf9b88ca7e7d343cc2a213becc897e512c03170311bccebe607cc263fb5b018",
-   "parent": "b726962e91bf6bffeaed4db1821131113243a737959f9a63a9eefa2ca8907458",
-   "creator": "Bob (remixer)",
-   "public_key": "33be79697ee7c410b668685e2a5c29cb355da1e59d296a4fdbad5305a6697a62",
-   "tool": "style remix",
-   "note": "remix of Alice's edit",
-   "timestamp": 1792127762
+  "478c3a2f45f19f79b9bda36056d536cb665584317106d2a705004e46efd8c1ef": {
+   "manifest": {
+    "schema": "provenance-proof/1",
+    "content_sha256": "8b17efe2da7658e1c4955389aa8484f8421389a915bc1511cb6540eb9d54047c",
+    "soft_bindings": [
+     {
+      "alg": "org.provenance-proof.pdq.1",
+      "value": "59b649ac6b5b3cf90493f8e43f633524e5260b748e6bdcdb08d25a96e7182439",
+      "quality": 100
+     },
+     {
+      "alg": "com.adobe.trustmark.Q",
+      "value": "429270106492"
+     }
+    ],
+    "parents": [
+     "494aa08140a4c7ed407dca1485ff574414725f4ecf5823d3bb2e33d851d23a22"
+    ],
+    "creator": "Bob (remixer)",
+    "public_key": "eecb33fed9681a7cd9867949d33f01261f97a1edf6b722805286289e6edc9d89",
+    "actions": [
+     {
+      "action": "c2pa.edited",
+      "softwareAgent": "style remix",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+      "parameters": {
+       "model": "stabilityai/sd-turbo",
+       "prompt": "at night, moonlight",
+       "seed": 1244723149,
+       "strength": 0.4
+      }
+     }
+    ],
+    "note": "remix of Alice's edit",
+    "claimed_time": 1796555209
+   },
+   "signature": "152132eb5cbe9362d05e63e988ee1572d1f2edbdfbaf04d2d15834a2c8e4f2d02a9b5c36e511fd45a91b4560d4093303cbb3426394777ef676c5985988b4aa07"
   },
-  "signature": "80b13c29d775f3d5b8b05336186ba968109e24b9b08790966e1ccb1c6b4b32db7da448e3366ab5b46b15218293a6230047be06fb8ab63f4ec6c5dbd492b8270d"
- },
- "e8ee1090e43d12ed3138dd97c1eea13f82421a68af6a34af8e16bcb4fc5d8efb": {
-  "manifest": {
-   "content_sha256": "d82a2f1fc96d79e7c67748854b6d7346a9fc7eeec425046603fd4f437bfd426e",
-   "phash": "9a513096c124ab63565faf604d87f0951b60e5d379fca37af05b2e0567322c3e",
-   "parent": null,
-   "creator": "Charlie (demo)",
-   "public_key": "bf1427e3aecf3ef3fc6ce2a8112ac25d1c90f83a0007d876a50f434e6d62461e",
-   "tool": "img2img",
-   "note": "registered via demo UI",
-   "timestamp": 1792127794
-  },
-  "signature": "3029139fb9b430b9afcf273236d90d24ee4c7ee2b13cc96bde8dd1d211040b9156af1ba6bd3c10d5b806fb9642976c24ba2c675f6528c67549eb13c263aeb809"
- },
- "1a058f6595973bc8c238ffa5ada58ad4ba902ae1c8cd80407def8442d946da26": {
-  "manifest": {
-   "content_sha256": "cde48caabe4fba704db41187e76d96f67ad7a45c3e654308ec81c5f61cc334ba",
-   "phash": "9ad73096c524eb62565faf601587f01497e0e592f3fc837af05bae04c43aac2e",
-   "parent": "e8ee1090e43d12ed3138dd97c1eea13f82421a68af6a34af8e16bcb4fc5d8efb",
-   "creator": "Charlie (demo)",
-   "public_key": "bf1427e3aecf3ef3fc6ce2a8112ac25d1c90f83a0007d876a50f434e6d62461e",
-   "tool": "img2img",
-   "note": "registered via demo ",
-   "timestamp": 1792127933
-  },
-  "signature": "bccef495b81ff2bb73941338017938bf34bb422a29a72b65128b1143c030d9deaa62ae09b86142a30188f8514bb819b821a474abcc6b131cc79c07b8c89d7e04"
+  "fb54467b10252c3b185c440d7460d1b8345126d774912f0cd1808c7b4e028f3d": {
+   "manifest": {
+    "schema": "provenance-proof/1",
+    "content_sha256": "b30408eca4c90b4461d42b5d79ddaab038c1a5c7d69fd825f424a6d0a26d048e",
+    "soft_bindings": [
+     {
+      "alg": "org.provenance-proof.pdq.1",
+      "value": "4d40eecc624cc3a6d7b2deb6b664648de24ce65e9dd6f0d4e1b21922b967c092",
+      "quality": 100
+     },
+     {
+      "alg": "com.adobe.trustmark.Q",
+      "value": "446374082949"
+     }
+    ],
+    "parents": [
+     "5d010e7ce7c1d6e0985b1b383593cdf99dc855c011d06a30ba5ea6df37aed2f9",
+     "964f956300feca6c22c7345b48a163588094b6a76c05aaff98bd4d389459ac16"
+    ],
+    "creator": "Bob (remixer)",
+    "public_key": "eecb33fed9681a7cd9867949d33f01261f97a1edf6b722805286289e6edc9d89",
+    "actions": [
+     {
+      "action": "c2pa.edited",
+      "softwareAgent": "collage",
+      "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/compositeWithTrainedAlgorithmicMedia",
+      "parameters": {}
+     }
+    ],
+    "note": "collage of two remixes",
+    "claimed_time": 1796555209
+   },
+   "signature": "83c36c760646c376145552805552c2ccaab9200b7e037c362737b91dbab833d5d98f787eabdf1eca884787938e768a6b7b4f94889b8cd0427393f0e42a9f5801"
+  }
  }
 }
